@@ -1,0 +1,38 @@
+<mxfile host="app.diagrams.net" agent="lab13" version="24.0.0">
+  <diagram name="DFD level 0" id="DFD leve">
+    <mxGraphModel dx="1000" dy="760" grid="1" gridSize="10" guides="1" page="1" pageScale="1" pageWidth="1000" pageHeight="760" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="ec" value="Клиент" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="40" y="120" width="170" height="60" as="geometry"/></mxCell>
+        <mxCell id="ea" value="AI-сервис" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="40" y="300" width="170" height="60" as="geometry"/></mxCell>
+        <mxCell id="ep" value="Платёжный шлюз" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="40" y="480" width="170" height="60" as="geometry"/></mxCell>
+        <mxCell id="eadm" value="Администратор" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="40" y="660" width="170" height="60" as="geometry"/></mxCell>
+        <mxCell id="p1" value="1.0 Управление пользователями" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1"><mxGeometry x="360" y="60" width="200" height="60" as="geometry"/></mxCell>
+        <mxCell id="p2" value="2.0 Поиск и AI-подбор автомобилей" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1"><mxGeometry x="360" y="180" width="200" height="60" as="geometry"/></mxCell>
+        <mxCell id="p3" value="3.0 Бронирование" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1"><mxGeometry x="360" y="300" width="200" height="60" as="geometry"/></mxCell>
+        <mxCell id="p4" value="4.0 Оплата" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1"><mxGeometry x="360" y="420" width="200" height="60" as="geometry"/></mxCell>
+        <mxCell id="p5" value="5.0 Управление автопарком" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1"><mxGeometry x="360" y="540" width="200" height="60" as="geometry"/></mxCell>
+        <mxCell id="d1" value="D1 Пользователи" style="shape=partialRectangle;whiteSpace=wrap;html=1;left=0;right=0;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1"><mxGeometry x="780" y="60" width="200" height="50" as="geometry"/></mxCell>
+        <mxCell id="d5" value="D5 Поисковые запросы" style="shape=partialRectangle;whiteSpace=wrap;html=1;left=0;right=0;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1"><mxGeometry x="780" y="180" width="200" height="50" as="geometry"/></mxCell>
+        <mxCell id="d3" value="D3 Бронирования" style="shape=partialRectangle;whiteSpace=wrap;html=1;left=0;right=0;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1"><mxGeometry x="780" y="300" width="200" height="50" as="geometry"/></mxCell>
+        <mxCell id="d4" value="D4 Платежи" style="shape=partialRectangle;whiteSpace=wrap;html=1;left=0;right=0;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1"><mxGeometry x="780" y="420" width="200" height="50" as="geometry"/></mxCell>
+        <mxCell id="d2" value="D2 Автомобили" style="shape=partialRectangle;whiteSpace=wrap;html=1;left=0;right=0;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1"><mxGeometry x="780" y="540" width="200" height="50" as="geometry"/></mxCell>
+        <mxCell id="g1" value="Регистрационные данные / профиль" style="html=1;startArrow=classic;endArrow=classic;rounded=0;fontSize=11;" edge="1" parent="1" source="ec" target="p1"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="g2" value="Профиль пользователя" style="html=1;endArrow=classic;rounded=0;fontSize=11;" edge="1" parent="1" source="p1" target="d1"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="g3" value="Параметры поиска / список авто" style="html=1;startArrow=classic;endArrow=classic;rounded=0;fontSize=11;" edge="1" parent="1" source="ec" target="p2"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="g4" value="Поисковый запрос" style="html=1;endArrow=classic;rounded=0;fontSize=11;" edge="1" parent="1" source="p2" target="d5"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="g5" value="Запрос характеристик авто" style="html=1;startArrow=classic;endArrow=classic;rounded=0;fontSize=11;" edge="1" parent="1" source="p2" target="d2"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="g6" value="Признаки / ранжирование" style="html=1;startArrow=classic;endArrow=classic;rounded=0;fontSize=11;" edge="1" parent="1" source="ea" target="p2"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="g7" value="Выбор авто и дат / подтверждение" style="html=1;startArrow=classic;endArrow=classic;rounded=0;fontSize=11;" edge="1" parent="1" source="ec" target="p3"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="g8" value="Бронь" style="html=1;startArrow=classic;endArrow=classic;rounded=0;fontSize=11;" edge="1" parent="1" source="p3" target="d3"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="g9" value="Статус автомобиля" style="html=1;endArrow=classic;rounded=0;fontSize=11;" edge="1" parent="1" source="p3" target="d2"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="g10" value="Данные платежа" style="html=1;endArrow=classic;rounded=0;fontSize=11;" edge="1" parent="1" source="ec" target="p4"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="g11" value="Запрос / результат оплаты" style="html=1;startArrow=classic;endArrow=classic;rounded=0;fontSize=11;" edge="1" parent="1" source="p4" target="ep"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="g12" value="Платёж" style="html=1;endArrow=classic;rounded=0;fontSize=11;" edge="1" parent="1" source="p4" target="d4"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="g13" value="Данные автомобилей / отчёты" style="html=1;startArrow=classic;endArrow=classic;rounded=0;fontSize=11;" edge="1" parent="1" source="eadm" target="p5"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="g14" value="Карточка автомобиля" style="html=1;endArrow=classic;rounded=0;fontSize=11;" edge="1" parent="1" source="p5" target="d2"><mxGeometry relative="1" as="geometry"/></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
